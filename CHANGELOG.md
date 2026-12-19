@@ -9,6 +9,8 @@
 
 ## Unreleased
 
+- Harden CI: pin GitHub Actions to immutable commit SHAs, drop persisted checkout credentials, add a 15-minute job timeout, cancel superseded runs, audit dependencies, and keep npm and Action updates flowing through Dependabot.
+- Update locked `semver`, `zod`, and transitive `undici` to patched releases with no known vulnerabilities.
 - Clarified the Action's privacy model, read-only permissions, SHA-pinning option, and v1 beta boundaries.
 - Link exact npm registry deprecation findings to a version-specific Changes.Watch package-status page, clearly labelled as automated registry data rather than editorially verified coverage.
 
